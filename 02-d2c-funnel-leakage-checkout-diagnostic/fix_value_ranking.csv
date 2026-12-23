@@ -1,0 +1,6 @@
+stage,extra_orders_from_plus5pp_step,extra_revenue_inr,data_label
+add_to_cart,917,1388047,SIMULATED
+product_view,628,950276,SIMULATED
+checkout_start,581,879761,SIMULATED
+payment_start,449,679234,SIMULATED
+landing_view,383,579447,SIMULATED

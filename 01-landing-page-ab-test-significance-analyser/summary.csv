@@ -1,0 +1,17 @@
+metric,value,data_label
+sessions_total,48000.0,SIMULATED
+cvr_control_pct,3.37,SIMULATED
+cvr_variant_pct,4.36,SIMULATED
+cvr_lift_pp,0.99,SIMULATED
+cvr_lift_relative_pct,29.5,SIMULATED
+z_statistic,5.64,SIMULATED
+p_value,1.73e-08,SIMULATED
+revenue_per_session_control_inr,55.0,SIMULATED
+revenue_per_session_variant_inr,69.45,SIMULATED
+bounce_control_pct,46.8,SIMULATED
+bounce_variant_pct,41.1,SIMULATED
+required_sessions_per_arm_80pct_power,5917.0,SIMULATED
+rollout_extra_orders_per_300k_sessions,2975.0,SIMULATED
+rollout_extra_revenue_per_300k_sessions_inr,4335930.0,SIMULATED
+mobile_cvr_control_pct,3.26,SIMULATED
+mobile_cvr_variant_pct,4.14,SIMULATED

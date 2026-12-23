@@ -1,0 +1,5 @@
+match_band,campaigns,spend_inr,revenue_inr,clicks,orders,roas,cvr_pct,spend_share_pct,data_label
+low_under_0.4,192,8948809.0,7427701.0,252812,5419,0.83,2.14,19.1,SIMULATED
+mid_0.4_0.6,291,15698466.0,19351169.0,433969,13459,1.23,3.1,33.4,SIMULATED
+good_0.6_0.8,307,16378701.0,26273139.0,474175,18579,1.6,3.92,34.9,SIMULATED
+strong_over_0.8,110,5926942.0,11570743.0,170051,8227,1.95,4.84,12.6,SIMULATED

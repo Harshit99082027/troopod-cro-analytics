@@ -1,0 +1,15 @@
+metric,value,data_label
+campaigns,900.0,SIMULATED
+total_spend_inr,46952918.0,SIMULATED
+blended_roas,1.38,SIMULATED
+low_match_campaigns,182.0,SIMULATED
+low_match_spend_share_pct,17.9,SIMULATED
+low_match_roas,0.82,SIMULATED
+strong_match_roas,1.94,SIMULATED
+low_match_cvr_pct,2.11,SIMULATED
+strong_match_cvr_pct,4.8,SIMULATED
+match_coefficient_log_roas,1.518,SIMULATED
+regression_r2,0.242,SIMULATED
+fix_low_to_mid_extra_revenue_inr,3419170.0,SIMULATED
+roas_after_fix,1.45,SIMULATED
+roas_uplift_after_fix_pct,5.3,SIMULATED

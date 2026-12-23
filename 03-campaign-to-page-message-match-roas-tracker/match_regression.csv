@@ -1,0 +1,7 @@
+term,coefficient,data_label
+const,-0.737,SIMULATED
+match_score,1.518,SIMULATED
+vertical_fashion,-0.005,SIMULATED
+vertical_fitness,-0.01,SIMULATED
+vertical_food,0.05,SIMULATED
+vertical_home,-0.015,SIMULATED

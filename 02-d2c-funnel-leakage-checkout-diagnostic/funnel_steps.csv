@@ -1,0 +1,7 @@
+stage,sessions,step_conversion_pct,dropped,data_label
+landing_view,101345,84.5,18655,SIMULATED
+product_view,52190,51.5,49155,SIMULATED
+add_to_cart,18400,35.3,33790,SIMULATED
+checkout_start,10235,55.6,8165,SIMULATED
+payment_start,7374,72.0,2861,SIMULATED
+purchase,6466,87.7,908,SIMULATED
